@@ -30,14 +30,4 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
 </div>
 
-<h3 align="center">🛡️ Networking & Security</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/Network-Engineering-blue?style=for-the-badge&logo=cisco" alt="Networking" />
-  <img src="https://img.shields.io/badge/Cyber-Security-red?style=for-the-badge&logo=kalilinux" alt="Cybersecurity" />
-  <br /><br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-</div>
-
 <br>
