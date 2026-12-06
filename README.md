@@ -42,7 +42,7 @@
 <p align="center">
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
     <img
-      src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
+      src="https://streak-stats.demolab.com?user=Nnzo8&theme=tokyonight&hide_border=true"
       alt="Ninzo's GitHub contribution streak"
     />
   </a>
